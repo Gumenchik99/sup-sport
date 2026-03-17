@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "736433368123",
+    "project_id": "sportmate-33aca",
+    "storage_bucket": "sportmate-33aca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:736433368123:android:b583b7a2e0d4d244e0401e",
+        "android_client_info": {
+          "package_name": "com.sportmate.sportmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVK_iHEtRXF4OGyOPRvz0lIEGbnYpkMF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

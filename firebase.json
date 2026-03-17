@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "sportmate-33aca",
+          "appId": "1:736433368123:android:b583b7a2e0d4d244e0401e",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "sportmate-33aca",
+          "configurations": {
+            "android": "1:736433368123:android:b583b7a2e0d4d244e0401e",
+            "ios": "1:736433368123:ios:de74c47dc4fb6299e0401e",
+            "macos": "1:736433368123:ios:de74c47dc4fb6299e0401e",
+            "web": "1:736433368123:web:735f11d3c843f691e0401e",
+            "windows": "1:736433368123:web:c600ff06ac62e4c9e0401e"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
